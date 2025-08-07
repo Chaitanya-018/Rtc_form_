@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSRTC</title>
+    <meta name="author" content="Somachaitanya Nammi">
+    <link rel="stylesheet" href="./form.css">
+    <link rel="icon" href="./logo_1.jpg">
+</head>
+
+<body>
+    <!-- header part -->
+    <div class="main_block">
+        <div class="head">
+            <!-- rtc logo -->
+            <img src="./logo_1.jpg" alt="rtc logo">
+
+            <p class="p1">TELANGANA STATE ROAD TRANSPORT CORPORATION</p>
+            <p class="p2">GENERAL BUS PASS APPLICATION</p>
+        </div>
+    </div>
+
+    <!-- form section -->
+
+    <div>
+
+        <!-- Applicant details -->
+        <form class="forms_part">
+            <fieldset class="fd_1">
+                <legend class="led_1">Applicant Details</legend>
+                <div class="frm_11">
+
+                    <!-- name -->
+                    <label for="name">Name <span style="color:red">*</span></label>
+                    <input type="text" id="name" name="name" maxlength="20" required>
+                    <div class="note">(Maximum characters: 20)</div>
+
+                    <!-- Date of birth -->
+                    <label for="dob">Date of birth <span style="color:red">*</span> <br>
+                        <small>(dd/mm/yyyy)</small></label>
+                    <input type="date" id="dob" name="dob" required style="width: 150px;padding: 5px;"><br>
+
+                    <!-- Age As on -->
+                    <div class="age-inputs">
+                        <label for="age_">Age As on:</label>
+                        <input type="text" id=age_ name="years"> Year(s)
+                        <input type="text" id=age_ name="months"> Month(s)
+                        <input type="text" id=age_ name="days"> Day(s)
+                    </div>
+
+                    <!-- WhatsApp No -->
+                    <div class="wht-in">
+                        <label for="whatsapp">WhatsApp No <span style="color:red">*</span></label>
+                        <input type="text" id="whatsapp" name="whatsapp" pattern="[6789][0-9]" minlength="10"
+                            maxlength="10" required>
+                    </div>
+
+                    <!-- Photo -->
+                    <div class="ph_in">
+                        <label for="photo">Photo <span style="color:red">*</span></label>
+                        <fieldset>
+                            <input type="file" id="photo" name="photo" required>
+                        </fieldset>
+                    </div>
+                </div>
+
+                <div class="frm_12">
+
+                    <!-- Guardian's Name -->
+                    <div class="fa_name">
+                        <label for="fatherName">Father's / Guardian's Name <span style="color:red">*</span></label>
+                        <input type="text" id="fatherName" name="fatherName" required>
+                    </div>
+
+                    <!-- Gender -->
+                    <div class="age_in">
+                        <label>Gender <span style="color:red">*</span></label>
+                        <div class="rad_age">
+                            <label><input type="radio" name="gender" value="Female" required> Female</label>
+                            <label><input type="radio" name="gender" value="Male"> Male</label>
+                        </div>
+                    </div>
+
+                    <!-- Aadhaar No -->
+                    <div class="aag_in">
+                        <label for="aadhaar">Aadhaar No:</label>
+                        <input type="text" id="aadhaar" name="aadhaar" minlength="12" maxlength="12">
+                    </div>
+
+                    <!-- E-mail Id -->
+                    <div class="mail_in">
+                        <label for="email">E-mail Id <span style="color:red">*</span></label>
+                        <input type="text" id="email" name="email" pattern="[a-z]+[0-9]+[!#$%^&*]@gmail\.com" required>
+                    </div>
+                </div>
+            </fieldset>
+
+        </form>
+        <!-- Residential Address Details -->
+
+        <form class="forms_part">
+            <fieldset class="fd_1">
+
+                <legend class="led_1">Residential Address Details</legend>
+                <div class="frm_11">
+
+                    <!-- Applicants Address -->
+                    <label for="address">Applicants Address <span style="color:red">*</span></label>
+                    <textarea name="address" id="address"></textarea>
+                    <div class="note_1">(Maximum characters: 20) <br> You have <input type="text" value="20"
+                            style="width: 30px;"> characters left
+                    </div>
+
+                    <!-- Mandel -->
+                    <div class="man_">
+                        <label for="mandel">Mandel <span style="color:red">*</span></label>
+                        <select name="mandel" id="mandel">
+                            <option value="Hyderbad">HYDERABAD</option>
+                        </select>
+                    </div>
+
+                    <!-- Pincode -->
+                    <div class="pin_co">
+                        <label for="pincode">Pincode <span style="color:red">*</span></label>
+                        <input type="text" id="pincode" name="pinnumber" minlength="6" maxlength="6" required>
+                    </div>
+                </div>
+
+
+                <div class="frm_22">
+                    <!-- District -->
+                    <div class="dict_">
+                        <label for="dist">District <span style="color:red">*</span></label>
+                        <select name="dist" id="dist">
+                            <option value="Hyderbad">HYDERABAD</option>
+                        </select>
+                    </div>
+
+
+                    <!-- Village -->
+                    <div class="vil_">
+                        <label for="vill">Village <span style="color:red">*</span></label>
+                        <select name="vill" id="vill">
+                            <option value="Hyderbad">HYDERABAD</option>
+                            <option value="Hyderbad">HYDERABAD</option>
+                        </select>
+                    </div>
+
+                </div>
+            </fieldset>
+
+        </form>
+
+        <!-- Pass Type Details -->
+
+        <form class="forms_part">
+            <fieldset class="fd_1">
+
+                <legend class="led_1">Pass Type Details</legend>
+                <div class="frm_11">
+
+
+                    <!-- City  -->
+                    <div class="city_">
+                        <label for="city">City <span style="color:red">*</span></label>
+                        <select name="city" id="city">
+                            <option value="Hyderbad">HYDERABAD</option>
+                        </select>
+                    </div>
+
+                    <!-- Pass Type -->
+                    <div class="pass_ty">
+                        <label for="pass_type">Pass Type <span style="color:red">*</span></label>
+                        <select name="pass_type" id="pass_type">
+                            <option value="" selected>---Select---</option>
+                            <option value="">Greater Pass</option>
+                            <option value="">General Metro Express Route Pass</option>
+                            <option value="">Ordinary Pass</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+        </form>
+        <!-- 
+        Mode of Payment & Pass Collection -->
+
+        <form class="forms_part">
+            <fieldset class="fd_1">
+
+                <legend class="led_1">Mode of Payment & Pass Collection</legend>
+                <div class="frm_11">
+                    <!-- Payment Mode -->
+                    <div class="pay_">
+                        <label for="pay">Payment Mode <span style="color:red">*</span></label>
+                        <select name="pay" id="pay">
+                            <option value="Hyderbad">Select Payment Mode</option>
+                            <option value="Hyderbad">Payment Counter</option>
+                        </select>
+                    </div>
+
+                    <!-- Pass Delivery Mode -->
+                    <div class="pass_del">
+                        <label for="pass_de">Pass Delivery Mode<span style="color:red">*</span></label>
+                        <select name="pass_de" id="pass_de">
+                            <option value="Hyderbad">Select Delivery Mode</option>
+                            <option value="Hyderbad">All Counter</option>
+                        </select>
+                    </div>
+
+                    <!-- Center -->
+                    <div class="coll_pass">
+                        <label for="city_1">Center at which you to Collect Pass<span style="color:red">*</span></label>
+                        <select name="city" id="city_1">
+                            <option value="">---Select---</option>
+                        </select>
+                    </div>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+    <!-- captcha and submit section -->
+    <div class="footer">
+        <img src="./captcha.png" alt="" width="200px"> <br>
+        <input type="text" name="" id=""><br><br>
+        <button type="submit">Submit</button>
+    </div>
+</body>
+</html>

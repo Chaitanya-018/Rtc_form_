@@ -1,0 +1,201 @@
+.main_block{
+    display: flex;
+    justify-content: center;
+    
+}
+
+.head{
+    background-color: #dfe6ff;
+    width: 52%;
+    border-radius: 40px;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+.head img{
+    height: 50px;
+    width: 50px;
+    margin-top: 5px;
+}
+.p1{
+    color: blue;
+    margin-top: -1px;
+}
+.led_1{
+    background-color:#2e7eb7;
+    font-size: 18px;
+    padding: 3px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight:900;
+    color: white;
+    border-radius: 5px;
+    
+
+}
+.forms_part{
+    display: flex;
+    justify-content: center;
+}
+
+
+.fd_1{
+    width: 50%;
+    margin-top: 5px;
+    border-radius: 5px;
+    background-color: #fafafa;
+    display: flex;
+    
+
+}
+.frm_12{
+    margin-left: 40px;
+}
+.form_grp{
+     display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+.note{
+    margin-left: 55px;
+    color:red;
+    font-size: 15px;
+}
+
+.age-inputs input{
+    width: 20px;
+    margin-right: 5px;
+    margin-top: 15px;
+
+}
+
+.wht-in{
+    margin-top: 15px;
+}
+.ph_in{
+    margin-top: 7px;
+    display: flex;
+}
+.ph_in fieldset{
+    width: 5px;
+   
+}
+
+.age_in{
+    display: flex;
+    margin-top: 25px;
+}
+.rad_age{
+    margin-left: 130px;
+}
+
+.aag_in{
+    margin-top: 27px;
+}
+.aag_in input{
+    margin-left: 100px;
+}
+
+.mail_in{
+    margin-top: 17px;
+}
+.mail_in input{
+    margin-left: 110px;
+}
+
+.note_1{
+    margin-left: 130px;
+    color:red;
+    font-size: 15px;
+}
+
+.man_ select{
+    margin-left: 70px; 
+    width: 160px;
+    margin-top: 5px;
+    padding: 5px;
+}
+
+.pin_co{
+    margin-top: 10px;
+}
+.pin_co input{
+    margin-left: 65px;
+}
+
+.frm_22{
+    margin-left: 10%;
+}
+
+.dict_ select{
+    margin-left: 115px;
+    margin-top: 20px;
+    width: 160px;
+    padding: 5px;
+}
+
+.vil_ select{
+    margin-left: 115px;
+    margin-top: 20px;
+    width: 160px;
+    padding: 5px;
+}
+
+.city_ select{
+      margin-left: 90px;
+    margin-top: 20px;
+    width: 200px;
+    padding: 5px;
+
+}
+
+.pass_ty select{
+      margin-left: 53px;
+    margin-top: 20px;
+    width: 200px;
+    padding: 5px;
+
+}
+
+.pay_ select{
+     margin-left: 60px;
+    margin-top: 20px;
+    width: 200px;
+    padding: 5px;
+
+}
+
+.pass_del select{
+     margin-left: 30px;
+    margin-top: 20px;
+    width: 200px;
+    padding: 5px;
+}
+.coll_pass select{
+      margin-left: 40px;
+    margin-top: 20px;
+    width: 250px;
+    padding: 5px;
+}
+
+.footer{
+    
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 100px;
+    
+}
+button{
+    background-color: palevioletred;
+    color: white;
+    font-weight: bold;
+    border: palevioletred;
+    width: 100px;
+    padding: 10px;
+}
+.footer img{
+    margin-left: 15px;
+}
+.footer input{
+    padding: 5px;
+}
